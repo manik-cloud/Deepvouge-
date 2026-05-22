@@ -1,0 +1,6 @@
+{
+  "name": "DeepVoyage",
+  "description": "An ultra-premium AI-powered travel intelligence and immersive city discovery agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
