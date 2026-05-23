@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DeepVoyage Web</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <p class="eyebrow">DEEP INTELLIGENCE AGENT</p>
+        <h1>DeepVoyage</h1>
+        <p class="subtitle">Travel intelligence dashboard for city discovery and trip planning.</p>
+      </header>
+
+      <main>
+        <section class="search-panel card">
+          <label for="cityInput">Search a city</label>
+          <div class="search-row">
+            <input id="cityInput" type="text" placeholder="Tokyo" />
+            <button id="searchButton">Analyze</button>
+          </div>
+        </section>
+
+        <section id="status" class="card status">Ready. Search for a city to begin.</section>
+
+        <section id="dashboard" class="card hidden">
+          <h2 id="cityTitle"></h2>
+          <p id="citySummary"></p>
+          <div class="grid">
+            <article>
+              <h3>Highlights</h3>
+              <ul id="highlights"></ul>
+            </article>
+            <article>
+              <h3>3-Day Itinerary</h3>
+              <ol id="itinerary"></ol>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

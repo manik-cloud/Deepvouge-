@@ -1,0 +1,61 @@
+:root {
+  --bg: #050505;
+  --panel: #121212;
+  --text: #ececec;
+  --accent: #00aaff;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at 20% 0%, #0a2736 0%, var(--bg) 45%);
+  color: var(--text);
+}
+
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+header h1 { margin: 0; }
+.eyebrow {
+  letter-spacing: 0.25em;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.subtitle { opacity: 0.8; }
+
+.card {
+  background: linear-gradient(180deg, #1a1a1a, #0f0f0f);
+  border: 1px solid #2a2a2a;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+.search-row { display: flex; gap: 0.75rem; margin-top: 0.5rem; }
+input {
+  flex: 1;
+  background: #0b0b0b;
+  border: 1px solid #313131;
+  color: var(--text);
+  padding: 0.7rem;
+  border-radius: 10px;
+}
+button {
+  background: var(--accent);
+  border: none;
+  color: #00273d;
+  font-weight: 700;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.hidden { display: none; }
+
+@media (max-width: 720px) {
+  .grid { grid-template-columns: 1fr; }
+}
